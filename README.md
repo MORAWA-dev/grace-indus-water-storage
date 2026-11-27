@@ -1,8 +1,8 @@
 # GRACE-based terrestrial water storage dynamics in the Upper Indus Basin
 
-**Status:** completed independent research project, November 2026. Five analysis CSVs and eight scientific figures are included; the completed notebooks and editable QGIS project are being added.
+**Status:** completed independent research project, November 2026. Four reproducible source notebooks, five verified analysis CSVs, eight scientific figures, and an editable QGIS project are included. The original executed notebooks are retained in the author's research archive.
 
-![Study area](figures/study_area.png)
+![Topography and study area](qgis/upper_indus_elevation_map.png)
 
 ## Research question
 
@@ -28,7 +28,7 @@ Upper Indus detrended snow-detection anomalies were positively associated with s
 
 ![Lag correlations](figures/lag_correlations.png)
 
-The [research report](report/Research_Report.md) contains the full methods, results and limitations. The full research archive includes the editable QGIS project and accompanying layers.
+The [research report](report/Research_Report.md) contains the full methods, results and limitations. Open [the QGIS project](qgis/upper_indus_study_area.qgz) with its accompanying layers retained in the same directory.
 
 ## Sources
 
@@ -46,4 +46,4 @@ Upstream HydroBASINS topology defines an approximate Tarbela catchment. GRACE TW
 
 ## Reproducibility
 
-Google Colab CPU; Earth Engine, pandas, NumPy, SciPy, statsmodels, matplotlib, GeoPandas. QGIS 3.44 for the layout. Account-specific authentication and task metadata are excluded from the public notebooks. Reset validation flags deliberately before rerunning exports. Data attribution is provided above; third-party datasets retain their original terms.
+Google Colab CPU; Earth Engine, pandas, NumPy, SciPy, statsmodels, matplotlib, GeoPandas. QGIS 3.44 for the layout. Public notebooks omit execution outputs and account-specific metadata; results are independently available in the CSVs and figures. Set your own project and export-root paths and confirm validation flags deliberately before rerunning exports. Data attribution is provided above; third-party datasets retain their original terms.

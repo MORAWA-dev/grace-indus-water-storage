@@ -20,9 +20,9 @@ The 252 calendar months per basin were retained. Missing GRACE observations were
 
 ## 3. Results
 
-![Study area and topography](../figures/study_area.png)
+![Study area and topography](../qgis/upper_indus_elevation_map.png)
 
-*Figure 1. Nested HydroBASINS study domains; the outlet is approximate.*
+*Figure 1. SRTM topography and nested HydroBASINS study domains; the outlet is approximate.*
 
 | Metric | Indus | Upper Indus |
 |---|---:|---:|
